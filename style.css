@@ -1,0 +1,126 @@
+body {
+ background: #FFFFFF;
+ color : #9F8DBB;
+ font-family: Calibri;
+ font-size: 17px;
+ font-weight: bold;
+ margin: 50px; 
+ padding: 60px;
+ background: white;                         
+ border-radius: 4px;                        
+ width: 800px; 
+
+}
+h1,h2,h3 {
+  font-family: 'Roboto', sans-serif;
+ 
+}
+h1 {
+ color: #88C1CF;
+ font-size: 32px;
+}
+h2 {
+	color: #371273;
+	font-size: 24px;
+	font-weight: bold;
+}
+a {
+	text-decoration: none;
+	color: #474747;
+	font-weight: lighter;
+}
+a:hover {
+	color: #DEE2E6
+
+}
+
+/*Custom design with class*/
+
+.container {
+	width: 700px
+	margin: 40px auto;
+}
+
+.card-white {
+	background-color: white;
+	padding: 40px;
+	box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+	border-radius: 5px;
+	margin: 20px 0px;
+	text-align:center;
+}
+
+.img-circle {
+	border-radius: 50%;
+}
+
+.btn-blue {
+	background-color: #474747;
+	color: white;
+	padding: 15px 20px;
+	border-radius: 5px;
+}
+.btn-blue:hover {
+	background-color: pink;
+	color: white;
+}
+
+.list-inline  {
+	list-style: none;
+	padding-left: 0px;
+}
+
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+
+.list-inline i {
+	font-size: 30px;
+	color: pink;
+}
+
+.list-inline i:hover {
+	color: #474747;
+}
+
+#introduction p {
+	margin-bottom: 40px;
+
+}
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
+
+.sidebar {
+  position: fixed;
+  width: 200px;
+  left: 0;
+  top: 0;
+  bottom: 0;
+}
+.page-content {
+  margin-left: 200px;
+}
+.sidebar ul {
+  list-style: none;
+	padding-left: 0px;
+	
+}
+}
